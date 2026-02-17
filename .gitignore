@@ -1,0 +1,112 @@
+gitignore# ============================================================================
+# .gitignore for Emotion Detection Project
+# ============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Data (too large for GitHub)
+data/
+datasets/
+data/raw/
+data/processed/
+data/augmented/
+
+# Models (too large for GitHub - 454MB model.pth)
+models/saved_models/
+models/checkpoints/
+*.pth
+*.pkl
+*.h5
+*.ckpt
+*.weights
+
+# Documentation (submit separately to TCS iON)
+documentation/
+test_reports/
+test_documents/
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# Frontend (using standalone app instead)
+src/frontend/
+
+# Logs
+*.log
+outputs/logs/
+logs/
+deployment_logs.log
+training_logs.log
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Screenshots (optional - remove this line if you want to upload screenshots)
+outputs/screenshots/
+
+# Cache
+.cache/
+*.cache
+
+# Environment variables
+.env
+.env.local
+```
+
+---

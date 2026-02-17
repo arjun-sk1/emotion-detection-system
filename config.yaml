@@ -1,0 +1,126 @@
+# ROCK SOLID Configuration - 70%+ with < 15% gap
+
+# Model Configuration
+model:
+  name: "bert-base-uncased"
+  num_labels: 6
+  max_length: 128
+  dropout: 0.3  # Moderate (not 0.5)
+  use_bilstm: true
+  bilstm_hidden_dim: 256
+  bilstm_layers: 2
+  freeze_bert_layers: 6  # Freeze only 6 (not 9)
+
+# Training Configuration
+training:
+  batch_size: 16
+  num_epochs: 12
+
+  # Standard proven LRs
+  learning_rate: 0.00002  # 2e-5
+  bert_learning_rate: 0.00001  # 1e-5
+
+  # Moderate regularization
+  weight_decay: 0.01
+
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  early_stopping_patience: 5
+
+  # NO fancy techniques
+  use_focal_loss: false
+  label_smoothing: 0.0
+  use_mixup: false
+  use_swa: false
+
+  # Simple linear schedule
+  use_cosine_schedule: false
+
+# Data Configuration
+data:
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  random_seed: 42
+
+  # Multi-dataset
+  use_goemotions: true
+  use_dair_emotion: true
+  use_isear: true
+
+  # Balanced 10k per emotion
+  samples_per_emotion: 10000
+
+  # Light augmentation
+  augmentation_factor: 2
+
+# Emotions
+emotions:
+  labels:
+    - happiness
+    - sadness
+    - love
+    - anger
+    - surprise
+    - neutral
+
+  colors:
+    happiness: "#FFD700"
+    sadness: "#4169E1"
+    love: "#FF1493"
+    anger: "#FF4500"
+    surprise: "#9370DB"
+    neutral: "#808080"
+
+# Paths
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_augmented: "data/augmented"
+  models: "models"
+  outputs: "outputs"
+  logs: "outputs/logs"
+  metrics: "outputs/metrics"
+  visualizations: "outputs/visualizations"
+  documentation: "documentation"
+
+# Evaluation
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+
+  analyze_sarcasm: true
+  analyze_negations: true
+  analyze_abbreviations: true
+  analyze_mixed_emotions: true
+
+  min_confidence: 0.6
+  high_confidence: 0.8
+
+# Testing
+testing:
+  num_test_cases: 30
+  categories:
+    - basic_emotions
+    - sarcasm
+    - negations
+    - mixed_emotions
+    - edge_cases
+    - real_world
+
+# Visualization
+visualization:
+  plot_confusion_matrix: true
+  plot_training_curves: true
+  plot_metrics_comparison: true
+  save_format: "png"
+  dpi: 300
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  save_logs: true
