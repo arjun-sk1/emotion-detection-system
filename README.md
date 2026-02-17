@@ -281,16 +281,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- GitHub: [@yourusername](https://github.com/yourusername)
+  Arjun S Kumar
+- Email: arjunsk205@gmail.com
+- LinkedIn: 
+- GitHub: [@arjun-sk1](https://github.com/arjun-sk1)
 
 **Academic Project**
-- Institution: [Your College Name]
+- Institution: [Yenepoya (Deemed to be University)]
 - Course: BCA (Bachelor of Computer Applications)
-- Year: 2024-2025
-- Guide: [Guide Name]
+- Year: 2023-2026
+
 
 ## 🙏 Acknowledgments
 
